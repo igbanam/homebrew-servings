@@ -5,23 +5,23 @@ class HledgerCal < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/igbanam/hledger-cal/releases/download/v0.1.0.1/hledger-cal-v0.1.0.1-x86_64-apple-darwin.tar.gz"
-      sha256 "0d228788068480ca43c71f68ef6ab2ae36323b86dea54ec46e1e2d419a2f1cf1"
+      url "https://github.com/igbanam/hledger-cal/releases/download/v0.1.1.0/hledger-cal-v0.1.1.0-x86_64-apple-darwin.tar.gz"
+      sha256 "753b463e7d6c5c26adab8490b629ddb9244124a555a02fcf104aafff80987f16"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/igbanam/hledger-cal/releases/download/v0.1.0.1/hledger-cal-v0.1.0.1-aarch64-apple-darwin.tar.gz"
-      sha256 "32faaf2f60568f467f1f3b8f76dc1ff381acc2f9caddb2f1a31c753d5df576ad"
+      url "https://github.com/igbanam/hledger-cal/releases/download/v0.1.1.0/hledger-cal-v0.1.1.0-aarch64-apple-darwin.tar.gz"
+      sha256 "37187b5940dc851094e683a7789f1e3181e996a04948224b35b14f7b2aa45fc4"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/igbanam/hledger-cal/releases/download/v0.1.0.1/hledger-cal-v0.1.0.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "086f8e79bc066eda2dab8a7ee67fc6ddc71999a51edce28b315ddd3cafb868dc"
+      url "https://github.com/igbanam/hledger-cal/releases/download/v0.1.1.0/hledger-cal-v0.1.1.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e22fd271658ea3b4f5ad3dd6fc950d6ed9fe0149a34d721031ac394d6f9f9127"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/igbanam/hledger-cal/releases/download/v0.1.0.1/hledger-cal-v0.1.0.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6ff6b8811c7dd2a2e69218ad7949c5d01f5b3a1154930fa7954094fe71bd5089"
+      url "https://github.com/igbanam/hledger-cal/releases/download/v0.1.1.0/hledger-cal-v0.1.1.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "90438299b64e831bd155c81be8f28b7bb05d3d24fd75b3c5785991c17f160139"
     end
   end
 
