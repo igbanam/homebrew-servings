@@ -1,26 +1,26 @@
 class Reckless < Formula
   desc "LSP server for Ledger CLI and HLedger"
   homepage "https://github.com/igbanam/reckless"
-  version "1.2.1"
+  version "1.2.2"
   license "MIT"
 
   # macOS: separate native binaries for Apple Silicon and Intel.
   on_macos do
     on_arm do
       url "https://github.com/igbanam/homebrew-servings/releases/download/v#{version}/reckless-darwin-arm64.tar.gz"
-      sha256 "47026d0bddbb223f2514f45cbae1f075b4cc4c2da3d1f48ece5fc3f4ed62d052"
+      sha256 "e3f826330d1ff37b83ae3ac1a7eba9076db8935c3f262d47b7d839720a5ed311"
     end
 
     on_intel do
       url "https://github.com/igbanam/homebrew-servings/releases/download/v#{version}/reckless-darwin-amd64.tar.gz"
-      sha256 "7a8d2a1ad51ec37dd9c1d03910c0631a3883256bb405dd23826973f3af82bd09"
+      sha256 "0905e58592add3905797be044087c8800d184470f9c60b11cca6dd664be81d31"
     end
   end
 
   # Linux (Intel/AMD64)
   on_linux do
     url "https://github.com/igbanam/homebrew-servings/releases/download/v#{version}/reckless-linux-amd64.tar.gz"
-    sha256 "ca9525a2386acb530977449549fda06686f88ed9270e7f1b383abebd268477a2"
+    sha256 "cde12aea22fb3c45a29573a75ea9c522745ebf410879a11839a00f13e3010aad"
   end
 
   # Windows is not supported by Homebrew; Windows users install with
