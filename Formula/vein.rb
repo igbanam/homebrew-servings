@@ -3,31 +3,31 @@ class Vein < Formula
   homepage "https://github.com/igbanam/vein"
   # Needed though `brew audit` on macOS calls it redundant: from the Linux file names Homebrew
   # reads 64 ("arm64") and 86.64 ("x86_64").
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/igbanam/vein/releases/download/v0.7.0/vein-0.7.0-macos-arm64.tar.gz"
-      sha256 "6e360a7a12680311f1b41c6ac7cb9af1fdc89955b06c77e0fc8dbdb27dd47c12"
+      url "https://github.com/igbanam/vein/releases/download/v0.8.0/vein-0.8.0-macos-arm64.tar.gz"
+      sha256 "a2307e42d37e41660d9ef42b68fcb692d9e3694421ab8c5bb5f862fde8dc150b"
     end
     # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
     on_intel do
-      url "https://github.com/igbanam/vein/releases/download/v0.7.0/vein-0.7.0-macos-arm64.tar.gz"
-      sha256 "6e360a7a12680311f1b41c6ac7cb9af1fdc89955b06c77e0fc8dbdb27dd47c12"
+      url "https://github.com/igbanam/vein/releases/download/v0.8.0/vein-0.8.0-macos-arm64.tar.gz"
+      sha256 "a2307e42d37e41660d9ef42b68fcb692d9e3694421ab8c5bb5f862fde8dc150b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/igbanam/vein/releases/download/v0.7.0/vein-0.7.0-linux-arm64.tar.gz"
-      sha256 "843f8ff282da0970cd950a48a52799e38a7a54ecec753216046c1e1a8d0b6162"
+      url "https://github.com/igbanam/vein/releases/download/v0.8.0/vein-0.8.0-linux-arm64.tar.gz"
+      sha256 "15cabaa272b73692ec63c2ce6d77fefc2394c275dba35e569ef6a10484258885"
     end
     on_intel do
-      url "https://github.com/igbanam/vein/releases/download/v0.7.0/vein-0.7.0-linux-x86_64.tar.gz"
-      sha256 "acca4fb49d1527875ac9c52e0c738d45806a049f35ee9b398faeac883da8e29f"
+      url "https://github.com/igbanam/vein/releases/download/v0.8.0/vein-0.8.0-linux-x86_64.tar.gz"
+      sha256 "2e5ab097a4b4e5ef502040d01ab4eb556aec3e2574c0a6426feb22bc4753fd06"
     end
   end
 
@@ -45,9 +45,10 @@ class Vein < Formula
   # anomalyco/tap carries another one.
   def caveats
     <<~EOS
-      vein runs Blood to check, test and build apps, and needs Blood 0.0.25 exactly.
-      Install Blood from https://blood-lang.org; it can download 0.0.25 itself.
-      Blood also needs Clang 16 or newer, Git and, on Linux, lld.
+      vein runs Blood to check, test and build apps, and needs Blood 0.0.30 exactly.
+      Install Blood from https://blood-lang.org; it can download 0.0.30 itself.
+      Blood also needs Clang 18 or newer on arm64 (Apple Clang 17 on a Mac), Clang 16 or
+      newer on x86-64, Git and, on Linux, lld.
     EOS
   end
 
